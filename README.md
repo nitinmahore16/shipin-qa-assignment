@@ -156,5 +156,3 @@ src
 
 📧 **[nitinmahore16@gmail.com](mailto:nitinmahore16@gmail.com)**
 
-or
-✅ make it more professional for interview impression
