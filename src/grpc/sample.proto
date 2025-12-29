@@ -1,0 +1,10 @@
+syntax = "proto3";
+package grpcbin;
+
+service GRPCBin {
+  rpc DummyUnary (DummyMessage) returns (DummyMessage) {}
+}
+
+message DummyMessage {
+  string message = 1;
+}

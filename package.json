@@ -1,0 +1,20 @@
+{
+  "name": "shipin-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:e2e": "npx playwright test",
+    "build": "tsc -p ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/pg": "^8.16.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/proto-loader": "^0.7.15",
+    "pg": "^8.12.0"
+  }
+}
